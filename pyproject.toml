@@ -1,0 +1,13 @@
+[project]
+name = "excel-report-automation"
+version = "1.0.0"
+description = "Merge, clean and summarise Excel/CSV files into one formatted master report."
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.1", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
